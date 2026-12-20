@@ -2,6 +2,6 @@
 	path = .registry
 	url = https://github.com/tanopereira/tanopereira.r-universe.dev
 	branch = HEAD
-[submodule "AutoLabeller"]
-	path = AutoLabeller
-	url = https://github.com/tanopereira/AutoLabeller
+[submodule "claris"]
+	path = claris
+	url = https://github.com/tanopereira/claris
